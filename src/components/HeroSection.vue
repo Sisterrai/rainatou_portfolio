@@ -24,7 +24,7 @@
                             </a>
                             
                            
-                            <a href="../../public/cv_rainatou_bawah_datascientist.pdf" download 
+                            <a href="../../public/CV_Rainatou_BAWAH_Developpeuse_Data" download 
                             class="border-2 border-blue-400 px-8 md:px-10 py-4 rounded-xl relative group w-full sm:w-max flex justify-center hover:bg-blue-400/10 transition-all duration-300">
                                 <span>Téléchargez mon CV</span>
                             </a>

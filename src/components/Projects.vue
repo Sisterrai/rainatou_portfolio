@@ -53,117 +53,88 @@ import {ref} from 'vue'
 const projects = ref([
     {
         id: 1,
-        title : "E-commerce Plateforme",
-        desc:'Lorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsum',
-        image: '../../public/photo_profil_02.jpeg',
+        title : "Analyse de sentiments",
+        desc:'Analyse des sentiments des avis de films récupérés sur Reddit',
+        image: "../../public/data_1.jpg",
         category: 'Data / IA',
         boardColor:'border-blue-500/20',
         badgColor:"bg-blue-500",
-        technos: [
+        technos: [ 
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Pandas", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Kafka", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"ScickitLearn", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"PowerBI", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
+            
         ]
     },
      {
         id: 2,
-        title : "Yowl",
-        desc:'Lorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsum',
-        image: '../../public/photo_profil_02.jpeg',
+        title : "Analyse Exploratoire de Données",
+        desc:'Analyse des données issues d’un site web de livraison de courses',
+        image: "../../public/data_2.jpg",
         category: 'Data / IA',
         boardColor:'border-blue-500/20',
         badgColor:"bg-blue-500",
         technos: [
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Pandas", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Numpy", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Seaborn", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"ScikotLearn", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Matplotlib", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"PLotly", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
         ]
     },
      {
         id: 3,
         title : "YOWL",
-        desc:'Lorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsum',
-        image: '../../public/photo_profil_02.jpeg',
+        desc:'Conception d’une plateforme d’appréciation des contenus d’internet',
+        image: "../../public/dev_1.jpg",
         category: 'Devéloppement web',
         boardColor:'border-blue-500/20',
         badgColor:"bg-blue-500",
         technos: [
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Laravel", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
                 name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"API", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
         ]
     },
      {
         id: 4,
         title : "Freeads",
-        desc:'Lorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsumLorem ipsum',
-        image: '../../public/photo_profil_02.jpeg',
+        desc:'Conception d’une plateforme de publicité en ligne',
+        image: "../../public/dev_2.jpg",
         category: 'Développement web',
         boardColor:'border-blue-500/20',
         badgColor:"bg-blue-500",
         technos: [
             {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
-            },
-            {
-                name:"Vue.js", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
+                name:"Laravel", class:'bg-blue-500/20 border-blue-400/30 text-blue-200'
             },
         ]
     }
